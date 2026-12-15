@@ -44,6 +44,20 @@
 
 - **Aura AI:** AI-powered document intelligence and industrial maintenance assistant.
 - **BLDC Drive System:** Low-power BLDC drive for electric drive applications.
+---
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Slokesh1403&show_icons=true&theme=tokyonight)
+
+### 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Slokesh1403&layout=compact&theme=tokyonight)
+
+### 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Slokesh1403&theme=tokyonight)
+
 
 ### 🔗 Connect With Me
 
