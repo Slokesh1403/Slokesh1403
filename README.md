@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi 👋, I'm Lokesh S
 
-<!--
-**Slokesh1403/Slokesh1403** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Python Developer | Generative AI Developer
 
-Here are some ideas to get you started:
+🎓 B.E. Electrical & Electronics Engineering – 2026
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Chennai, Tamil Nadu, India
+
+💻 Passionate about Python, Machine Learning and Generative AI.
+
+🤖 Interested in building AI-powered applications using LLMs and Retrieval-Augmented Generation (RAG).
+
+### 🛠️ Technical Skills
+
+- **Programming:** Python, SQL
+- **Libraries:** NumPy, Pandas, Scikit-learn
+- **Generative AI:** LLMs, RAG, LangChain, Gemini API
+- **Vector Database:** Qdrant
+- **Database:** PostgreSQL
+- **Frameworks:** Streamlit, FastAPI
+- **Tools:** Git, GitHub, VS Code
+
+### 🚀 Projects
+
+- **Aura AI:** AI-powered document intelligence and industrial maintenance assistant.
+- **BLDC Drive System:** Low-power BLDC drive for electric drive applications.
+
+### 🔗 Connect With Me
+
+- LinkedIn: [Lokesh S](https://www.linkedin.com/in/slokesh4677/)
+- GitHub: [Slokesh1403](https://github.com/Slokesh1403)
+
+---
+
+⭐ Always learning, building and improving!
