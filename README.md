@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="github-banner.png" width="100%" />
-</p>
+
 # Hi 👋, I'm Lokesh S
 
 ### Aspiring Python Developer | Generative AI Developer
