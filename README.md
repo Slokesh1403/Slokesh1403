@@ -19,6 +19,19 @@
 - **Database:** PostgreSQL
 - **Frameworks:** Streamlit, FastAPI
 - **Tools:** Git, GitHub, VS Code
+### 💻 Languages and Technologies
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,mysql,html,css,git,github,vscode](https://skillicons.dev/icons?i=python,mysql,html,css,git,github,vscode)" /> \</p>
+
+### 🤖 AI & Machine Learning
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn](https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn)" /> \</p>
+
+### 🧰 Tools & Frameworks
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=fastapi,flask,react,postgres,docker](https://skillicons.dev/icons?i=fastapi,flask,react,postgres,docker)" />
+\</p>
 
 ### 🚀 Projects
 
