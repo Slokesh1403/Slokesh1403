@@ -1,7 +1,36 @@
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:164e63,100:7c3aed&text=LOKESH%20S&fontColor=ffffff&fontSize=55&fontAlignY=38&desc=AI%20%7C%20GENAI%20%7C%20PYTHON%20%7C%20ENGINEERING&descAlignY=58&descSize=16" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Aspiring+Generative+AI+Developer;Building+Intelligent+AI+Systems;Python+%7C+Machine+Learning+%7C+RAG;Learning+%7C+Building+%7C+Innovating" />
+
+<br/>
+
+<a href="https://github.com/Slokesh1403">
+<img src="https://img.shields.io/badge/GitHub-Slokesh1403-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://www.linkedin.com/in/slokesh4677">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+</div>
+
+---
+
+<h2 align="center">👋 Hi, I'm Lokesh S</h2>
+
 <p align="center">
-  <img src="github-banner.png" width="100%" />
+  <b>Aspiring Generative AI Developer | Python Developer</b>
 </p>
-# Hi 👋, I'm Lokesh S
+
+<p align="center">
+  🎓 B.E. Electrical & Electronics Engineering — 2026<br/>
+  📍 Chennai, Tamil Nadu, India<br/>
+  🤖 Exploring LLMs, RAG, AI Agents and intelligent automation<br/>
+  ⚡ Building practical AI and engineering projects
+</p>
+
 
 ### Aspiring Python Developer | Generative AI Developer
 
