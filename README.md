@@ -99,3 +99,61 @@
 ---
 
 ⭐ Always learning, building and improving!
+
+<h2 align="center">🧑‍💻 ABOUT ME</h2>
+
+<p align="center">
+  I am an aspiring AI and Generative AI Developer passionate about
+  building intelligent applications and solving real-world problems
+  through technology.
+</p>
+
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+
+### 🚀 What I'm Doing
+
+- 🤖 Building AURA AI
+- 🧠 Exploring Generative AI
+- 🔗 Learning RAG architectures
+- ⚙️ Developing AI automation systems
+- 🐍 Improving Python skills
+
+</td>
+<td width="50%" valign="top">
+
+### 🎯 Current Focus
+
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation
+- AI Agents & Multi-Agent Systems
+- Machine Learning
+- React & FastAPI
+- Vector Databases — Qdrant
+
+</td>
+</tr>
+</table>
+
+---
+
+<h2 align="center">⚡ DEVELOPER SNAPSHOT</h2>
+
+<div align="center">
+
+| Area | Current Status |
+|:---|:---|
+| 🤖 Generative AI | Learning & Building |
+| 🐍 Python | Practicing & Developing |
+| 🧠 Machine Learning | Project Development |
+| ⚡ Electrical Engineering | Academic Projects |
+| 🌐 Web Development | React & FastAPI |
+
+</div>
+
+<h3 align="center">💡 My Philosophy</h3>
+
+<p align="center">
+  <i>"Don't just learn technology. Build something meaningful with it."</i>
+</p>
