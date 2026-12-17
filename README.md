@@ -176,9 +176,9 @@ Python · TensorFlow · Keras · CNN · NumPy · Pandas · Streamlit
 
 <br/>
 
-<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D GitHub Contributions"/>
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
 
-<img width="100%" src="https://raw.githubusercontent.com/Slokesh1403/Slokesh1403/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/Slokesh1403/Slokesh1403/output/github-contribution-grid-snake-dark.svg" width="100%" />
 
 </div>
 
